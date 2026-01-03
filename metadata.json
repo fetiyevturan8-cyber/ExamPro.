@@ -1,0 +1,7 @@
+{
+  "name": "EduPro - Gelişmiş Eğitim Platformu",
+  "description": "Öğretmenler için sınıf ve test yönetimi, öğrenciler için interaktif sınav ve sertifika takip platformu.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
